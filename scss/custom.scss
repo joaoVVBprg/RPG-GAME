@@ -1,0 +1,47 @@
+// custom.scss — paleta medieval (dourado, vinho, marrom, pergaminho)
+
+// 1. Functions do Bootstrap (necessário antes de qualquer override)
+@import "bootstrap/scss/functions";
+
+// 2. Sobrescreve as variáveis ANTES de importar o resto do Bootstrap
+$primary: #c9a227; // dourado — destaque principal
+$secondary: #6b1e23; // vinho — destaque secundário / bordas
+$danger: #8b2e2e; // vermelho — erro, exclusão
+$success: #4e6b3a; // verde musgo — sucesso
+$info: #3e5c76; // azul aço — barra de mana
+
+$body-bg: #1c140d; // fundo principal
+$body-color: #f4e9d8; // texto principal
+$border-color: #6b1e23; // bordas padrão
+
+// Cor de fundo dos cards/inputs (não é uma variável nativa do Bootstrap,
+// então é aplicada via CSS normal mais abaixo, depois do import)
+$input-bg: #2e2115;
+$input-color: $body-color;
+$input-border-color: $border-color;
+$input-focus-border-color: $primary;
+
+$card-bg: #2e2115;
+$card-border-color: $border-color;
+$card-cap-bg: #1c140d; // faixa do título do card
+$card-cap-color: $primary;
+
+$list-group-bg: #2e2115; // itens do card (atributos)
+$list-group-border-color: $border-color;
+
+$progress-bg: #1c140d; // fundo das barras de vida/stamina
+$progress-height: 0.5rem;
+
+// 3. Variáveis padrão + mapas de cores do Bootstrap
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+
+// 4. Bootstrap completo, já com a paleta aplicada
+@import "bootstrap/scss/bootstrap";
+
+// 5. Ajustes finos que não têm variável própria no Bootstrap
+.form-label,
+.form-text {
+  color: #e6d5b8;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- pergaminho/lista -->
+  <rect x="10" y="8" width="28" height="32" rx="3"></rect>
+  <line x1="16" y1="17" x2="32" y2="17"></line>
+  <line x1="16" y1="24" x2="32" y2="24"></line>
+  <line x1="16" y1="31" x2="26" y2="31"></line>
+</svg>
